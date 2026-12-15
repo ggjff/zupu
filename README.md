@@ -42,3 +42,4 @@ XcodeGen 生成工程后用 Xcode 构建；CI 见 `.github/workflows/build.yml`
 ## 许可证
 
 GPL-3.0，见 [LICENSE](LICENSE)。
+<!-- rebuild 2026-12-16 01:15 CST -->
