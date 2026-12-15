@@ -1,0 +1,21 @@
+{
+  "apps": [
+    {
+      "buildVersion": "1",
+      "bundleIdentifier": "com.ggjff.zupu",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.1/Zupu.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zupu/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.1",
+      "localizedDescription": "原生 SwiftUI 虎扑足球客户端（只看不发）：国际足球 / 中国足球专区、帖子流、帖子详情、亮评与回复。最低 iOS 18.4。",
+      "name": "足扑",
+      "size": 0,
+      "version": "0.1.1",
+      "versionDate": "2026-12-16T00:00:00Z",
+      "versions": []
+    }
+  ],
+  "identifier": "com.ggjff.zupu.source",
+  "name": "足扑",
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/ggjff/zupu/main/apps.json"
+}
