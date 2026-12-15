@@ -16,6 +16,11 @@ enum APIError: LocalizedError {
     }
 }
 
+private struct NextDataEnvelope<P: Decodable>: Decodable {
+    let props: Props
+    struct Props: Decodable { let pageProps: P }
+}
+
 /// 只读网络层：限速、GET 去重、退避重试、域名白名单。无登录、无写操作。
 final class APIClient {
     static let shared = APIClient()
@@ -119,11 +124,7 @@ final class APIClient {
         else { throw APIError.parse }
         let json = String(html[open.upperBound..<close.lowerBound])
         guard let jsonData = json.data(using: .utf8) else { throw APIError.parse }
-        struct Envelope<P: Decodable>: Decodable {
-            let props: Props
-            struct Props: Decodable { let pageProps: P }
-        }
-        return try JSONDecoder().decode(Envelope<T>.self, from: jsonData).props.pageProps
+        return try JSONDecoder().decode(NextDataEnvelope<T>.self, from: jsonData).props.pageProps
     }
 
     // MARK: - 接口
