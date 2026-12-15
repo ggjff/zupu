@@ -1,17 +1,26 @@
 {
   "apps": [
     {
-      "buildVersion": "1",
+      "buildVersion": "14",
       "bundleIdentifier": "com.ggjff.zupu",
       "developerName": "ggjff",
-      "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.1/Zupu.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/zupu/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.1",
+      "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.14/Zupu.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zupu/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.14",
       "localizedDescription": "原生 SwiftUI 虎扑足球客户端（只看不发）：国际足球 / 中国足球专区、帖子流、帖子详情、亮评与回复。最低 iOS 18.4。",
       "name": "足扑",
-      "size": 0,
-      "version": "0.1.1",
-      "versionDate": "2026-12-16T00:00:00Z",
-      "versions": []
+      "size": 237094,
+      "version": "0.1.14",
+      "versionDate": "2026-12-15T22:25:18Z",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "buildVersion": "14",
+          "date": "2026-12-15T22:25:18Z",
+          "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.14/Zupu.ipa",
+          "size": 237094,
+          "localizedDescription": "- 首版：虎扑足球专区只看不发客户端（国际足球 / 中国足球）\n- 专区列表、常用专区收藏置顶、帖子流翻页\n- 帖子详情图文、亮评、全部回复翻页\n- 深浅模式与正文字号设置"
+        }
+      ]
     }
   ],
   "identifier": "com.ggjff.zupu.source",
